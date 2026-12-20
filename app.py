@@ -38,5 +38,3 @@ WEIGHTS = {
     "pain_urgency_wtp": 0.20,
     "founder_fit_moat": 0.20,
 }
-
-}
